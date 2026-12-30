@@ -1,1 +1,3 @@
-# SCD_LAB7 - Run the classes in src as Java Application
+# SCD_LAB7 - Open Ended Lab (GitHub and Java threads)
+
+Run the classes in src as Java Application.
