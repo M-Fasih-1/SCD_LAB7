@@ -6,13 +6,9 @@ class ResultThread extends Thread {
 
     public void run() {
         System.out.println("Result: calculation started");
-        for (int i = 0; i < marks.length; i++) {
-            total = total + marks[i];
-        }
-        for (int i = 0; i < marks.length; i++) {
-            if (marks[i] > highest) {
-                highest = marks[i];
-            }
+        for (int mark : marks) {         // optimized: one loop instead of two
+            total += mark;
+            highest = Math.max(highest, mark);
         }
         try {
             Thread.sleep(1000);          // sleep(): pause for 1 second
